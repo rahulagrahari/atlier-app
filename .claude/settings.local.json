@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter --version)",
+      "Read(//Users/rahulagrahari/development/flutter/bin/**)",
+      "Read(//usr/local/bin/**)",
+      "Read(//Users/rahulagrahari/Library/**)",
+      "Bash(/Users/rahulagrahari/Downloads/flutter/bin/flutter *)",
+      "Bash(pod install *)",
+      "Bash(open *)",
+      "Bash(flutter clean *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" https://link-vault-26.preview.emergentagent.com/api/health)",
+      "Bash(curl -s https://link-vault-26.preview.emergentagent.com/api/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" https://link-vault-26.preview.emergentagent.com/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" https://link-vault-26.preview.emergentagent.com/urls)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" https://link-vault-26.preview.emergentagent.com/health)",
+      "Bash(curl -s https://link-vault-26.preview.emergentagent.com/health)",
+      "WebFetch(domain:compoundingmind.com)",
+      "WebSearch",
+      "Bash(curl -sL --max-time 10 \"https://compoundingmind.com\")",
+      "Bash(curl -sL --max-time 15 \"https://compoundingmind.com\")",
+      "Bash(python3 -c ' *)",
+      "Bash(export PATH=\"$HOME/Downloads/flutter/bin:$PATH\")",
+      "Bash(flutter analyze *)",
+      "Bash(flutter build *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
